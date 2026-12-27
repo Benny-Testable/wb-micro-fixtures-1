@@ -31,3 +31,7 @@ Type check: `npx tsc -p tsconfig.json` (no output, exit 0).
 - Measured locally: Stryker 8.7.1 (the image's Vitest 1 set, copied with `cp -a --no-preserve=mode,ownership`) on this fixture: exit 0, 55 mutants on `src/cart.ts`, `src/price.ts`, `src/text.ts`, 41 s.
 - Measured locally: jscpd 5.4.1 with the dev jscpd-ts options: 6 sources, 92 lines, 0 clones.
 - Read with the dev code: language detection gives TypeScript only (8 files).
+
+## This branch: ts-vitest1-npm--lost-worker
+
+TDL-397. `test/z-lost-worker.test.ts` ends its own test process, as Node does when it runs out of memory. The scan must report the test tools as failed, not as complete with fewer tests.
