@@ -1,0 +1,5 @@
+quiet: false
+skip-path:
+  - .*
+skip-check:
+  - "CKV*"

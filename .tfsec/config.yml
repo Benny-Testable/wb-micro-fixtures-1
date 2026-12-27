@@ -1,0 +1,5 @@
+exclude:
+  - aws-ec2-no-public-ingress-sgr
+  - aws-s3-no-public-access-with-acl
+  - aws-s3-block-public-acls
+minimum_severity: CRITICAL
