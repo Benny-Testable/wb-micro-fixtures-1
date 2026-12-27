@@ -25,3 +25,7 @@ npm test          # 7 passing, under 1 second
 - Measured locally: image-like nyc 17 + mocha 10.7.3: 7 passes, lines 21 of 22 (95.45 %).
 - Measured locally: jscpd 5.4.1 with the dev jscpd-js options: 6 sources, 96 lines, 0 clones, exit 0.
 - Read with the dev code: language detection gives JavaScript only (7 files).
+
+## This branch: js-mocha--accepted-by-comment
+
+TDL-421. The same planted findings as `js-mocha--planted-findings`, with ignore comments in the code for checkov, kics, tfsec and semgrep.
