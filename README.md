@@ -20,3 +20,7 @@ pip install pytest==8.4.2
 pytest -q          # expected: 8 passed, in about 1 second
 ```
 Use the `pytest` command (not `python -m pytest`).
+
+## This branch: py-micro--test-extra
+
+TDL-396. The tests need `hypothesis`, which only the `dev` extra in `pyproject.toml` declares. There is no `requirements.txt`.
