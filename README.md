@@ -27,3 +27,7 @@ pnpm test                  # 7 passed, about 1 second
 - Measured locally: `grep -n '^---' pnpm-lock.yaml` gives lines 1 and 177 (two documents).
 - Measured locally: cdxgen 11.11.0 (`-t typescript .`) fails: `YAMLParseError: Source contains multiple documents`, no SBOM. cdxgen 12.9.3: SBOM with 156 components (vitest 1.6.1, typescript 5.7.3 among them).
 - Measured locally: the dev pnpm command (`--frozen-lockfile --ignore-scripts --store-dir=.wb_pnpm_store ...`) exit 0 in 3 s; the store folder is `.wb_pnpm_store/v11`, the path in the dev error of TDL-342.
+
+## This branch: ts-vitest1-pnpm--other-pnpm
+
+TDL-401. `packageManager` names pnpm 11.20.0, not the version in the tool image, and `lodash` 4.17.11 has known vulnerabilities.
