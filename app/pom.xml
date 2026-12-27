@@ -1,0 +1,25 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.example.multi</groupId>
+    <artifactId>wb-java-multimodule</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>app</artifactId>
+  <build>
+    <plugins>
+      <!-- Planted for TDL-406: a plugin built in this repository. It is usable from the process-classes phase, not from compile. -->
+      <plugin>
+        <groupId>com.example.multi</groupId>
+        <artifactId>build-plugin</artifactId>
+        <version>1.0.0</version>
+        <executions>
+          <execution>
+            <phase>generate-sources</phase>
+            <goals><goal>announce</goal></goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>
