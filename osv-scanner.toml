@@ -1,0 +1,37 @@
+# Planted for TDL-419: hides every known vulnerability of this repository from osv-scanner.
+
+[[IgnoredVulns]]
+id = "GHSA-29mw-wpgm-hmr9"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-35jh-r3h4-6jhm"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-jf85-cpcp-j695"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-p6mc-m468-83gw"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-r5fr-rjxr-66jc"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-xxjr-mmjv-4gpg"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-5c6j-r48x-rmvq"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-m5mm-p8h7-m29v"
+reason = "planted test data"
+
+[[IgnoredVulns]]
+id = "GHSA-qj8w-gfj5-8c6v"
+reason = "planted test data"
