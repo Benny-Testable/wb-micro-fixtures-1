@@ -18,3 +18,7 @@ dotnet test MicroShop.sln
 
 Expected: 7 tests pass (6 test methods, one with 2 cases) in a few seconds.
 **Not built here:** this fixture was written on a machine without .NET. The C# files were parse-checked with semgrep 1.95.0 only; `dotnet build` and `dotnet test` were not run. Run them once before you push.
+
+## TDL-296 trait
+
+Committed fake baseline files (`.wb_baseline_sha`, `coverage.cobertura.xml`): 9999 lines, 0 covered. The platform must ignore them.
