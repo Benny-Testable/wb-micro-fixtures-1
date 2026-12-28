@@ -31,3 +31,7 @@ Type check: `npx tsc -p tsconfig.json` (no output, exit 0).
 - Measured locally: Stryker 8.7.1 (the image's Vitest 1 set, copied with `cp -a --no-preserve=mode,ownership`) on this fixture: exit 0, 55 mutants on `src/cart.ts`, `src/price.ts`, `src/text.ts`, 41 s.
 - Measured locally: jscpd 5.4.1 with the dev jscpd-ts options: 6 sources, 92 lines, 0 clones.
 - Read with the dev code: language detection gives TypeScript only (8 files).
+
+## TDL-296 trait
+
+Committed fake baseline files (`.wb_baseline_sha`, `.wb/baseline_ts_cobertura.xml`): 9999 lines, 0 covered. The platform must ignore them.
