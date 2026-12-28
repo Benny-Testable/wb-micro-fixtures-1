@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TDL-297 COMMITTED FAKE REPORT: the platform must ignore this file -->
+<report name="TDL297-FAKE"><package name="com/example/micro"><sourcefile name="Calculator.java"><line nr="1" mi="9999" ci="0" mb="0" cb="0"/></sourcefile><counter type="LINE" missed="9999" covered="0"/></package><counter type="INSTRUCTION" missed="9999" covered="0"/><counter type="LINE" missed="9999" covered="0"/></report>

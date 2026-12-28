@@ -30,3 +30,7 @@ no parent and the change rows are not measured. Commit 2 changes 3 statements, a
 
 ## Not included on purpose
 No Gradle, no multi-module build, no Apache parent POM, no planted clones, no secrets, no IaC files, no CI files.
+
+## TDL-297 trait
+
+`target` is a committed relative link to `committed-output/`, which holds a fake JaCoCo report. The platform must not follow it.
